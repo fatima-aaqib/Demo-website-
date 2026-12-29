@@ -1,0 +1,6 @@
+{
+  "name": "Grove & Gauge",
+  "description": "A commercial and industrial construction contractor delivering lasting spaces from planning through delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
