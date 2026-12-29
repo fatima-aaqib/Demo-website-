@@ -1,3 +1,9 @@
+import heroImage from '../assets/images/hero_construction_sunset_1798553636417.jpg';
+import servicesImage from '../assets/images/services_commercial_exterior_1798553636833.jpg';
+import projectRiversideImage from '../assets/images/project_riverside_office_1798553639190.jpg';
+import projectOakridgeImage from '../assets/images/project_oakridge_industrial_1798553638671.jpg';
+import projectNorthgateImage from '../assets/images/project_northgate_medical_1798553637952.jpg';
+
 export interface ServiceItem {
   id: string;
   title: string;
@@ -34,8 +40,8 @@ export interface ProjectItem {
   highlights: string[];
 }
 
-export const HERO_IMAGE = '/src/assets/images/hero_construction_sunset_1798553636417.jpg';
-export const SERVICES_IMAGE = '/src/assets/images/services_commercial_exterior_1798553636833.jpg';
+export const HERO_IMAGE = heroImage;
+export const SERVICES_IMAGE = servicesImage;
 
 export const SERVICES: ServiceItem[] = [
   {
@@ -119,7 +125,7 @@ export const PROJECTS: ProjectItem[] = [
     category: 'Commercial',
     description:
       'A full interior buildout that transformed a raw commercial space into a modern, functional office environment.',
-    image: '/src/assets/images/project_riverside_office_1798553639190.jpg',
+    image: projectRiversideImage,
     imageAlt:
       'Riverside Office Buildout featuring warm wood-slat ceiling, black steel-framed glass conference room, raw concrete column, and lounge area',
     specs: {
@@ -151,7 +157,7 @@ export const PROJECTS: ProjectItem[] = [
     category: 'Industrial',
     description:
       'Ground-up industrial distribution headquarters combining heavy-duty tilt-up concrete construction with an executive two-story glass office wing.',
-    image: '/src/assets/images/project_oakridge_industrial_1798553638671.jpg',
+    image: projectOakridgeImage,
     imageAlt:
       'Oakridge Logistics Center exterior showing dark charcoal concrete tilt-up panels, steel canopy, loading docks, and illuminated glass office corner at dusk',
     specs: {
@@ -183,7 +189,7 @@ export const PROJECTS: ProjectItem[] = [
     category: 'Medical',
     description:
       'A calm, code-compliant outpatient clinic lobby and patient suite buildout balancing clinical precision with warm architectural finishes.',
-    image: '/src/assets/images/project_northgate_medical_1798553637952.jpg',
+    image: projectNorthgateImage,
     imageAlt:
       'Northgate Medical Pavilion interior lobby with warm oak slat ceiling, dark honed limestone reception counter, black steel glass partitions, and daylight windows',
     specs: {
